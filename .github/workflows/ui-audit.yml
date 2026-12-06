@@ -1,0 +1,52 @@
+name: UI Layout & Accessibility Audit
+
+on:
+  pull_request:
+    branches: [staging, main]
+    paths:
+      - '*.html'
+      - 'assets/**'
+      - 'scripts/**'
+      - 'functions/**'
+      - 'package.json'
+      - 'tsconfig.json'
+      - '.github/workflows/ui-audit.yml'
+      - '!docs/**'
+      - '!**.md'
+
+jobs:
+  ui-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Run TypeScript and build checks
+        run: |
+          npx tsc --noEmit
+          npm run build
+
+      - name: Start local server and run UI audit
+        run: |
+          npm start &
+          SERVER_PID=$!
+          trap "kill $SERVER_PID 2>/dev/null || true" EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:3000 >/dev/null 2>&1; then
+              break
+            fi
+            sleep 1
+          done
+          npm run dod:ui
+          npm run dod:ui:overflow
