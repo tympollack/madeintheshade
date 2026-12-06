@@ -53,6 +53,16 @@
                         'brand-orange': '#CC5500',
                         'brand-dark': '#1A1A1A',
                         'brand-light': '#F9F9F9',
+                        sunshade: {
+                            DEFAULT: '#CC5500',
+                            orange: '#CC5500',
+                            charcoal: '#1A1A1A',
+                            offwhite: '#F9F9F9',
+                            400: '#fb923c',
+                            600: '#ea580c',
+                            700: '#CC5500',
+                            800: '#9a3412',
+                        },
                     },
                     fontFamily: {
                         sans: ['Inter', 'system-ui', 'sans-serif'],
@@ -133,15 +143,15 @@
 <body class="antialiased selection:bg-brand-orange selection:text-brand-light">
 
     <nav class="fixed w-full z-50 transition-all duration-300 backdrop-blur-md bg-brand-dark/90 border-b border-brand-orange/20" id="navbar">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20 gap-4">
-                <a href="/" class="flex-shrink-0 flex items-center gap-3 cursor-pointer group select-none">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 sm:h-20 gap-2 sm:gap-4">
+                <a href="/" class="min-w-0 min-h-[36px] flex items-center gap-1.5 sm:gap-3 py-1 cursor-pointer group select-none">
                     <!-- Brand Icon -->
-                    <div class="w-10 h-10 rounded-lg flex items-center justify-center group-hover:scale-105 transition-transform">
-                        <img src="/assets/sss_logo_trans.png" alt="SunShade Systems Logo" class="logo-img">
+                    <div class="w-7 h-7 sm:w-10 sm:h-10 shrink-0 rounded-lg flex items-center justify-center group-hover:scale-105 transition-transform">
+                        <img src="/assets/sss_logo_trans.png" alt="SunShade Systems Logo" class="h-7 sm:h-[45px] w-auto">
                     </div>
-                    <span class="font-extrabold text-xl sm:text-2xl tracking-tight text-white whitespace-nowrap">
-                        SunShade <span class="text-brand-orange">Systems</span>
+                    <span class="font-extrabold text-sm sm:text-xl md:text-2xl tracking-tight text-white truncate">
+                        SunShade <span class="text-orange-400">Systems</span>
                     </span>
                 </a>
                 <div class="hidden xl:flex items-center gap-2.5 2xl:gap-5">
@@ -188,17 +198,17 @@
                     <a href="#tactical-networking" class="shrink-0 flex items-center hover:opacity-90 transition-opacity" title="Engineered multi-WAN bonding and sub-3-second transaction failover powered by Peplink SpeedFusion™">
                         <img src="/assets/peplink-silver-partner.svg" alt="Authorized Peplink Silver Partner | Peplink Certified Sales Specialist (PCSS)" class="h-12 2xl:h-16 w-auto shrink-0">
                     </a>
-                    <a href="#conversion" onclick="selectVector('commercial')" class="shrink-0 bg-brand-orange hover:bg-orange-600 text-brand-light px-4 2xl:px-6 py-2 2xl:py-2.5 rounded-full font-semibold transition-all shadow-lg hover:shadow-brand-orange/50 transform hover:-translate-y-0.5 whitespace-nowrap text-xs 2xl:text-sm">
+                    <a href="#conversion" onclick="selectVector('commercial')" class="shrink-0 bg-orange-700 hover:bg-orange-600 text-white px-4 2xl:px-6 py-2 2xl:py-2.5 rounded-full font-semibold transition-all shadow-lg hover:shadow-brand-orange/50 transform hover:-translate-y-0.5 whitespace-nowrap text-xs 2xl:text-sm">
                         Book Site Survey
                     </a>
                 </div>
                 <!-- Mobile / Tablet menu button & quick CTA -->
-                <div class="xl:hidden flex items-center gap-3">
-                    <a href="#conversion" onclick="selectVector('commercial')" class="bg-brand-orange hover:bg-orange-600 text-brand-light px-4 py-2 rounded-full font-semibold text-xs transition-all shadow-md whitespace-nowrap">
+                <div class="xl:hidden flex items-center gap-1.5 sm:gap-3 shrink-0">
+                    <a href="#conversion" onclick="selectVector('commercial')" class="bg-orange-700 hover:bg-orange-600 text-white px-2.5 sm:px-4 py-1.5 min-h-[34px] inline-flex items-center justify-center rounded-full font-semibold text-xs transition-all shadow-md shrink-0 whitespace-nowrap">
                         Book Survey
                     </a>
-                    <button id="mobile-menu-btn" class="text-brand-light hover:text-brand-orange focus:outline-none p-2" aria-label="Toggle menu">
-                        <i id="mobile-menu-icon" class="fa-solid fa-bars text-2xl transition-transform duration-300"></i>
+                    <button id="mobile-menu-btn" class="text-brand-light hover:text-orange-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 rounded-lg p-1.5 min-w-[34px] min-h-[34px] inline-flex items-center justify-center shrink-0" aria-label="Toggle menu">
+                        <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl sm:text-2xl transition-transform duration-300" aria-hidden="true"></i>
                     </button>
                 </div>
             </div>
@@ -263,11 +273,11 @@
             
             <!-- CTA -->
             <div class="mt-12 flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="#solution" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold rounded-full text-brand-light bg-brand-orange hover:bg-orange-600 transition-all shadow-[0_0_40px_-10px_rgba(204,85,0,0.8)] hover:shadow-[0_0_60px_-15px_rgba(204,85,0,1)] transform hover:-translate-y-1">
+                <a href="#solution" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold rounded-full text-white bg-orange-700 hover:bg-orange-600 transition-all shadow-[0_0_40px_-10px_rgba(204,85,0,0.8)] hover:shadow-[0_0_60px_-15px_rgba(204,85,0,1)] transform hover:-translate-y-1 text-center">
                     View Hardware Specs
-                    <i class="fa-solid fa-arrow-down ml-3"></i>
+                    <i class="fa-solid fa-arrow-down ml-3 shrink-0" aria-hidden="true"></i>
                 </a>
-                <a href="#conversion" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold rounded-full text-brand-light/90 bg-brand-light/10 hover:bg-brand-light/20 border border-brand-light/20 transition-all">
+                <a href="#conversion" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold rounded-full text-brand-light/90 bg-brand-light/10 hover:bg-brand-light/20 border border-brand-light/20 transition-all text-center">
                     Book a Site Survey
                 </a>
             </div>
@@ -283,8 +293,8 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                 <div>
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-brand-orange/20 text-brand-orange mb-6 text-sm font-bold uppercase tracking-wider">
-                        <i class="fa-solid fa-triangle-exclamation"></i> Operational Challenge
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-brand-orange/20 text-orange-300 mb-6 text-sm font-bold uppercase tracking-wider">
+                        <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Operational Challenge
                     </div>
                     <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-8">
                         Cellular Networks Fail Under <br/>
@@ -318,9 +328,9 @@
 
     <section id="solution" class="py-24 md:py-32 bg-brand-light text-brand-dark relative z-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
+            <div class="text-center max-w-2xl mx-auto mb-16">
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-brand-dark/10 text-brand-dark mb-4 text-sm font-bold uppercase tracking-wider">
-                    <i class="fa-solid fa-server text-brand-orange"></i> Field Hardware Architecture
+                    <i class="fa-solid fa-server text-orange-800" aria-hidden="true"></i> Field Hardware Architecture
                 </div>
                 <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">
                     12U Pelican Flypack & Multi-WAN Failover
@@ -332,14 +342,14 @@
 
             <!-- Technical Specifications Table -->
             <div class="bg-white rounded-3xl shadow-xl border border-brand-dark/10 overflow-hidden mb-12">
-                <div class="px-8 py-6 bg-brand-dark text-brand-light flex items-center justify-between border-b border-brand-light/10">
+                <div class="px-6 sm:px-8 py-6 bg-brand-dark text-brand-light flex flex-wrap items-center justify-between gap-3 border-b border-brand-light/10">
                     <div class="flex items-center gap-3">
-                        <i class="fa-solid fa-microchip text-brand-orange text-xl"></i>
+                        <i class="fa-solid fa-microchip text-orange-400 text-xl" aria-hidden="true"></i>
                         <h3 class="text-xl font-bold tracking-tight">System Specifications</h3>
                     </div>
-                    <span class="text-xs font-mono bg-brand-orange/20 text-brand-orange px-3 py-1 rounded-full font-bold uppercase">Field Operational Standard</span>
+                    <span class="text-xs font-mono bg-brand-orange/20 text-orange-300 px-3 py-1 rounded-full font-bold uppercase">Field Operational Standard</span>
                 </div>
-                <div class="overflow-x-auto">
+                <div class="overflow-x-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-700" tabindex="0" role="region" aria-label="System Specifications">
                     <table class="w-full text-left border-collapse">
                         <thead>
                             <tr class="border-b border-brand-dark/10 bg-brand-light/60 text-brand-dark text-xs uppercase tracking-wider font-semibold">
@@ -356,7 +366,7 @@
                                         <span>Core Router</span>
                                     </div>
                                 </td>
-                                <td class="py-4 px-6 md:px-8 font-semibold text-brand-orange align-top">Peplink MAX BR1 Pro 5G core router</td>
+                                <td class="py-4 px-6 md:px-8 font-semibold text-orange-800 align-top">Peplink MAX BR1 Pro 5G core router</td>
                                 <td class="py-4 px-6 md:px-8 text-brand-dark/80 align-top">GbE routing throughput, SpeedFusion bonding, and multi-carrier 5G/LTE connectivity.</td>
                             </tr>
                             <tr class="hover:bg-brand-orange/5 transition-colors">
@@ -396,7 +406,7 @@
                                         <span>Link Failover</span>
                                     </div>
                                 </td>
-                                <td class="py-4 px-6 md:px-8 font-semibold text-brand-orange align-top">Sub-3-second failover between cellular and satellite connections</td>
+                                <td class="py-4 px-6 md:px-8 font-semibold text-orange-800 align-top">Sub-3-second failover between cellular and satellite connections</td>
                                 <td class="py-4 px-6 md:px-8 text-brand-dark/80 align-top">Seamless automated switching without dropped transactions or lost payment terminal sessions.</td>
                             </tr>
                             <tr class="hover:bg-brand-orange/5 transition-colors">
@@ -419,9 +429,9 @@
     <!-- Environmental Telemetry Section (SPEC-WEB-04) -->
     <section id="telemetry" class="py-24 md:py-32 bg-brand-dark text-brand-light relative z-10 border-t border-brand-light/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-brand-orange/20 text-brand-orange mb-4 text-sm font-bold uppercase tracking-wider">
-                    <i class="fa-solid fa-cloud-bolt"></i> Safety & Telemetry
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-brand-orange/20 text-orange-300 mb-4 text-sm font-bold uppercase tracking-wider">
+                    <i class="fa-solid fa-cloud-bolt" aria-hidden="true"></i> Safety & Telemetry
                 </div>
                 <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">
                     Environmental Telemetry and Micro-Climate Sensing
@@ -471,9 +481,9 @@
     <!-- Tactical Edge Networking & Revenue Protection Section (TASK-WEB-MITS-PEPLINK-SECTION) -->
     <section id="tactical-networking" class="py-24 md:py-32 bg-brand-light text-brand-dark relative z-10 border-t border-brand-dark/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-brand-orange/10 text-brand-orange mb-4 text-sm font-bold uppercase tracking-wider">
-                    <i class="fa-solid fa-shield-halved"></i> Tactical Edge Networking & Revenue Protection
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-brand-orange/10 text-orange-800 mb-4 text-sm font-bold uppercase tracking-wider">
+                    <i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Tactical Edge Networking & Revenue Protection
                 </div>
                 <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6 text-brand-dark">
                     Field-Tested Multi-WAN Infrastructure for High-Density Environments
@@ -508,9 +518,9 @@
                         </ul>
                     </div>
                     <div class="mt-6 pt-4 border-t border-brand-dark/10">
-                        <a href="https://www.peplink.com/technology/speedfusion-bonding-technology/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-orange hover:underline">
+                        <a href="https://www.peplink.com/technology/speedfusion-bonding-technology/" target="_blank" rel="noopener" class="min-h-[32px] min-w-[32px] inline-flex items-center gap-1.5 py-1 text-xs font-semibold text-orange-800 hover:underline">
                             <span>Learn about SpeedFusion</span>
-                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px] shrink-0" aria-hidden="true"></i>
                         </a>
                     </div>
                 </div>
@@ -555,7 +565,7 @@
                         <ul class="space-y-3 text-brand-dark/80 text-sm md:text-base leading-relaxed">
                             <li class="flex items-start gap-2.5">
                                 <i class="fa-solid fa-check text-brand-orange mt-1 shrink-0"></i>
-                                <span>Deployed on enterprise-grade <a href="https://www.peplink.com/products/mobile-routers/max-br1-pro-5g/" target="_blank" rel="noopener" class="text-brand-orange hover:underline font-semibold">Peplink MAX BR1 Pro 5G</a> gateways paired with Mobility 42G external antennas.</span>
+                                <span>Deployed on enterprise-grade <a href="https://www.peplink.com/products/mobile-routers/max-br1-pro-5g/" target="_blank" rel="noopener" class="text-orange-800 hover:underline font-semibold">Peplink MAX BR1 Pro 5G</a> gateways paired with Mobility 42G external antennas.</span>
                             </li>
                             <li class="flex items-start gap-2.5">
                                 <i class="fa-solid fa-check text-brand-orange mt-1 shrink-0"></i>
@@ -568,18 +578,18 @@
                         </ul>
                     </div>
                     <div class="mt-6 pt-4 border-t border-brand-dark/10">
-                        <a href="https://www.peplink.com/products/mobile-routers/max-br1-pro-5g/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-orange hover:underline">
+                        <a href="https://www.peplink.com/products/mobile-routers/max-br1-pro-5g/" target="_blank" rel="noopener" class="min-h-[32px] min-w-[32px] inline-flex items-center gap-1.5 py-1 text-xs font-semibold text-orange-800 hover:underline">
                             <span>MAX BR1 Pro 5G Specifications</span>
-                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px] shrink-0" aria-hidden="true"></i>
                         </a>
                     </div>
                 </div>
             </div>
 
             <!-- Conversion Action Bar -->
-            <div class="bg-white border-2 border-brand-orange/30 rounded-3xl p-8 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-xl">
+            <div class="bg-white border-2 border-brand-orange/30 rounded-3xl p-6 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-xl">
                 <div>
-                    <span class="text-xs font-mono font-bold uppercase tracking-widest px-3 py-1 bg-brand-orange/10 text-brand-orange rounded-full mb-3 inline-block">
+                    <span class="text-xs font-mono font-bold uppercase tracking-widest px-3 py-1 bg-brand-orange/10 text-orange-800 rounded-full mb-3 inline-block">
                         Deployment Ready
                     </span>
                     <h4 class="text-2xl sm:text-3xl font-black text-brand-dark">
@@ -589,14 +599,14 @@
                         Schedule a tactical edge deployment assessment or review the detailed 12U Master Node hardware topology.
                     </p>
                 </div>
-                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full lg:w-auto shrink-0">
-                    <a href="#contact" onclick="selectVector('event_network')" class="inline-flex items-center justify-center gap-2 bg-brand-orange hover:bg-orange-600 text-brand-light font-bold px-6 py-3.5 rounded-xl text-sm sm:text-base transition-all shadow-lg hover:shadow-brand-orange/40 whitespace-nowrap">
+                <div class="flex flex-col md:flex-row items-stretch md:items-center gap-4 w-full lg:w-auto shrink-0">
+                    <a href="#contact" onclick="selectVector('event_network')" class="w-full md:w-auto max-w-full whitespace-normal text-center leading-snug inline-flex items-center justify-center gap-2 bg-orange-700 hover:bg-orange-600 text-white font-bold px-4 py-2.5 min-h-[44px] rounded-xl text-sm sm:text-base transition-all shadow-lg hover:shadow-brand-orange/40">
                         <span>Request Event Deployment Brief</span>
-                        <i class="fa-solid fa-arrow-right"></i>
+                        <i class="fa-solid fa-arrow-right shrink-0" aria-hidden="true"></i>
                     </a>
-                    <a href="#solution" class="inline-flex items-center justify-center gap-2 bg-brand-dark hover:bg-black text-brand-light font-bold px-6 py-3.5 rounded-xl text-sm sm:text-base transition-all shadow-md whitespace-nowrap">
+                    <a href="#solution" class="w-full md:w-auto max-w-full whitespace-normal text-center leading-snug inline-flex items-center justify-center gap-2 bg-brand-dark hover:bg-black text-brand-light font-bold px-4 py-2.5 min-h-[44px] rounded-xl text-sm sm:text-base transition-all shadow-md">
                         <span>View Flypack Hardware Architecture</span>
-                        <i class="fa-solid fa-sliders"></i>
+                        <i class="fa-solid fa-sliders shrink-0" aria-hidden="true"></i>
                     </a>
                 </div>
             </div>
@@ -653,8 +663,8 @@
     <section id="civic-services" class="py-24 md:py-32 bg-brand-dark text-brand-light relative z-10 overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-brand-orange/20 text-brand-orange mb-4 text-sm font-bold uppercase tracking-wider">
-                    <i class="fa-solid fa-cubes"></i> Makerverse Applications
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-brand-orange/20 text-orange-300 mb-4 text-sm font-bold uppercase tracking-wider">
+                    <i class="fa-solid fa-cubes" aria-hidden="true"></i> Makerverse Applications
                 </div>
                 <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">
                     Civic Microservices
@@ -771,6 +781,22 @@
         </div>
     </section>
 
+    <!-- Digital Canopy Ecosystem Bridge Strip (TASK-MITS-CANOPY-BRIDGE-BANNER) -->
+    <section id="ecosystem-bridge" aria-label="The Digital Canopy Ecosystem Bridge" class="py-5 sm:py-6 bg-brand-dark text-brand-light border-y border-brand-orange/40 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 border-l-4 border-brand-orange pl-4 sm:pl-5">
+                <p class="text-sm sm:text-base text-brand-light/90 leading-relaxed max-w-[720px]">
+                    <span class="font-bold text-orange-400">Built as part of The Digital Canopy.</span>
+                    Commercial event deployments directly fund community-owned edge networks, open civic tools, and our 20-hour workweek builder guild.
+                </p>
+                <a href="https://www.sunshade.icu" target="_blank" rel="noopener noreferrer" class="w-full lg:w-auto max-w-full shrink-0 whitespace-normal text-center leading-snug inline-flex items-center justify-center gap-2 min-h-[40px] px-4 py-2 rounded-lg bg-orange-700 hover:bg-orange-600 text-white font-semibold text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark">
+                    <span>Explore the full ecosystem at www.sunshade.icu</span>
+                    <i class="fa-solid fa-arrow-right text-xs shrink-0" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
     <!-- Dual-Vector Conversion Routing (SPEC-WEB-03) -->
     <section id="conversion" class="py-24 md:py-32 bg-brand-light text-brand-dark relative z-10 border-t border-brand-dark/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -791,8 +817,8 @@
                 <div class="bg-white border-2 border-brand-orange/40 hover:border-brand-orange rounded-3xl p-8 flex flex-col justify-between transition-all duration-300 shadow-xl hover:shadow-2xl">
                     <div>
                         <div class="flex items-center justify-between mb-6">
-                            <span class="text-xs font-mono font-bold uppercase tracking-widest px-3 py-1 bg-brand-orange text-brand-light rounded-full">Option A: Commercial Events</span>
-                            <i class="fa-solid fa-credit-card text-brand-orange text-2xl"></i>
+                            <span class="text-xs font-mono font-bold uppercase tracking-widest px-3 py-1 bg-orange-700 text-white rounded-full">Option A: Commercial Events</span>
+                            <i class="fa-solid fa-credit-card text-orange-700 text-2xl" aria-hidden="true"></i>
                         </div>
                         <h3 class="text-2xl font-black mb-3 text-brand-dark">Commercial Events</h3>
                         <p class="text-brand-dark/80 text-base leading-relaxed mb-6">
@@ -800,9 +826,9 @@
                         </p>
                     </div>
                     <div>
-                        <button type="button" onclick="selectVector('commercial')" class="w-full inline-flex items-center justify-center gap-2 bg-brand-orange hover:bg-orange-600 text-brand-light font-bold py-3.5 rounded-xl text-base transition-all shadow-lg hover:shadow-brand-orange/40">
+                        <button type="button" onclick="selectVector('commercial')" class="w-full max-w-full whitespace-normal text-center leading-snug inline-flex items-center justify-center gap-2 bg-orange-700 hover:bg-orange-600 text-white font-bold px-4 py-3.5 rounded-xl text-base transition-all shadow-lg hover:shadow-brand-orange/40">
                             <span>Book a Site Survey</span>
-                            <i class="fa-solid fa-arrow-right"></i>
+                            <i class="fa-solid fa-arrow-right shrink-0" aria-hidden="true"></i>
                         </button>
                     </div>
                 </div>
@@ -820,9 +846,9 @@
                         </p>
                     </div>
                     <div>
-                        <a href="#contact" onclick="selectVector('event_network')" class="w-full inline-flex items-center justify-center gap-2 bg-brand-orange hover:bg-orange-600 text-brand-light font-bold py-3.5 rounded-xl text-base transition-all shadow-lg hover:shadow-brand-orange/40">
+                        <a href="#contact" onclick="selectVector('event_network')" class="w-full max-w-full whitespace-normal text-center leading-snug inline-flex items-center justify-center gap-2 bg-orange-700 hover:bg-orange-600 text-white font-bold px-4 py-3.5 rounded-xl text-base transition-all shadow-lg hover:shadow-brand-orange/40">
                             <span>Request Deployment Brief</span>
-                            <i class="fa-solid fa-arrow-right"></i>
+                            <i class="fa-solid fa-arrow-right shrink-0" aria-hidden="true"></i>
                         </a>
                     </div>
                 </div>
@@ -863,8 +889,8 @@
                     <p class="text-brand-light/60 max-w-sm mb-6 leading-relaxed">
                         Field-deployable local network infrastructure and edge computing systems for high-density events and civic operations.
                     </p>
-                    <a href="https://linktr.ee/tymzpollack" target="_blank" class="inline-flex items-center gap-2 text-brand-orange hover:text-orange-400 font-bold transition-colors">
-                        <i class="fa-solid fa-link"></i> Founder's Linktree
+                    <a href="https://linktr.ee/tymzpollack" target="_blank" rel="noopener noreferrer" class="min-h-[32px] min-w-[32px] inline-flex items-center gap-2 py-1 text-orange-400 hover:text-orange-300 font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 rounded">
+                        <i class="fa-solid fa-link shrink-0" aria-hidden="true"></i> Founder's Linktree
                     </a>
 
                     <!-- Peplink Silver Partner Reseller Badge -->
@@ -879,14 +905,21 @@
                 </div>
                 
                 <div class="flex md:justify-center">
-                    <div>
-                        <h4 class="font-bold text-lg mb-6 text-brand-light/90 uppercase tracking-wider">Resources</h4>
-                        <ul class="space-y-4 text-brand-light/60">
-                             <li><a href="info.html" class="hover:text-brand-orange transition-colors">Event Infrastructure Model</a></li>
-                             <li><a href="#solution" class="hover:text-brand-orange transition-colors">12U Flypack Hardware Specs</a></li>
-                             <li><a href="#tactical-networking" class="hover:text-brand-orange transition-colors">Tactical Edge Networking</a></li>
-                             <li><a href="#telemetry" class="hover:text-brand-orange transition-colors">Environmental Telemetry</a></li>
-                             <li><a href="https://www.peplink.com/technology/speedfusion-bonding-technology/" target="_blank" rel="noopener noreferrer" class="hover:text-brand-orange transition-colors flex items-center gap-1.5"><span>Peplink SpeedFusion™</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px] opacity-70"></i></a></li>
+                    <div class="w-full max-w-xs">
+                        <h4 class="font-bold text-lg mb-4 text-brand-light/90 uppercase tracking-wider">Resources</h4>
+                        <ul class="space-y-1.5 text-brand-light/70">
+                             <li><a href="info.html" class="min-h-[32px] min-w-[32px] inline-flex items-center py-1 px-1 -mx-1 rounded hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark transition-colors">Event Infrastructure Model</a></li>
+                             <li><a href="#solution" class="min-h-[32px] min-w-[32px] inline-flex items-center py-1 px-1 -mx-1 rounded hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark transition-colors">12U Flypack Hardware Specs</a></li>
+                             <li><a href="#tactical-networking" class="min-h-[32px] min-w-[32px] inline-flex items-center py-1 px-1 -mx-1 rounded hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark transition-colors">Tactical Edge Networking</a></li>
+                             <li><a href="#telemetry" class="min-h-[32px] min-w-[32px] inline-flex items-center py-1 px-1 -mx-1 rounded hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark transition-colors">Environmental Telemetry</a></li>
+                             <li><a href="https://www.peplink.com/technology/speedfusion-bonding-technology/" target="_blank" rel="noopener noreferrer" class="min-h-[32px] min-w-[32px] inline-flex items-center gap-1.5 py-1 px-1 -mx-1 rounded hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark transition-colors"><span>Peplink SpeedFusion™</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px] opacity-70 shrink-0" aria-hidden="true"></i></a></li>
+                        </ul>
+
+                        <h4 class="font-bold text-lg mt-8 mb-4 pt-6 border-t border-brand-light/10 text-brand-light/90 uppercase tracking-wider">Ecosystem</h4>
+                        <ul class="space-y-1.5 text-brand-light/70">
+                             <li><a href="https://www.sunshade.icu" target="_blank" rel="noopener noreferrer" class="min-h-[32px] min-w-[32px] inline-flex items-center gap-1.5 py-1 px-1 -mx-1 rounded hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark transition-colors"><span>The Digital Canopy</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px] opacity-70 shrink-0" aria-hidden="true"></i></a></li>
+                             <li><a href="https://hub.sunshade.icu" target="_blank" rel="noopener noreferrer" class="min-h-[32px] min-w-[32px] inline-flex items-center gap-1.5 py-1 px-1 -mx-1 rounded hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark transition-colors"><span>SunShade Hub</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px] opacity-70 shrink-0" aria-hidden="true"></i></a></li>
+                             <li><a href="https://track.sunshade.icu" target="_blank" rel="noopener noreferrer" class="min-h-[32px] min-w-[32px] inline-flex items-center gap-1.5 py-1 px-1 -mx-1 rounded hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark transition-colors"><span>Public Tracker &amp; Bounties</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px] opacity-70 shrink-0" aria-hidden="true"></i></a></li>
                         </ul>
                     </div>
                 </div>
@@ -895,21 +928,21 @@
                     <div id="contact" class="w-full max-w-sm">
                         <h4 class="font-bold text-lg mb-4 text-brand-light/90 uppercase tracking-wider">Deployment Contact</h4>
                         <!-- Vector selection toggle -->
-                        <div class="flex rounded-lg bg-brand-light/10 p-1 mb-4 text-xs font-semibold">
-                            <button type="button" id="tab-commercial" onclick="selectVector('commercial')" class="flex-1 py-1.5 px-2 rounded-md transition-colors bg-brand-orange text-white text-center">Site Survey</button>
-                            <button type="button" id="tab-network" onclick="selectVector('event_network')" class="flex-1 py-1.5 px-2 rounded-md transition-colors text-brand-light/70 hover:text-white text-center">Event Network</button>
-                            <button type="button" id="tab-civic" onclick="selectVector('civic')" class="flex-1 py-1.5 px-2 rounded-md transition-colors text-brand-light/70 hover:text-white text-center">Civic Alpha</button>
+                        <div class="flex rounded-lg bg-brand-light/10 p-1 mb-4 text-xs font-semibold gap-1">
+                            <button type="button" id="tab-commercial" onclick="selectVector('commercial')" class="flex-1 min-h-[36px] py-2 px-2 rounded-md transition-colors bg-orange-700 text-white text-center">Site Survey</button>
+                            <button type="button" id="tab-network" onclick="selectVector('event_network')" class="flex-1 min-h-[36px] py-2 px-2 rounded-md transition-colors text-brand-light/80 hover:text-white text-center">Event Network</button>
+                            <button type="button" id="tab-civic" onclick="selectVector('civic')" class="flex-1 min-h-[36px] py-2 px-2 rounded-md transition-colors text-brand-light/80 hover:text-white text-center">Civic Alpha</button>
                         </div>
                         <form id="waitlist-form" class="space-y-3">
                             <!-- Honeypot field to deter bots -->
                             <div style="position: absolute; left: -5000px;" aria-hidden="true">
-                                <input type="text" id="waitlist-honey" name="fax_number" tabindex="-1" value="" autocomplete="off">
+                                <input type="text" id="waitlist-honey" name="fax_number" tabindex="-1" value="" autocomplete="off" aria-label="Leave blank" style="opacity: 0; pointer-events: none;">
                             </div>
                             <input type="hidden" id="waitlist-vector" name="vector" value="commercial">
-                            <input type="email" id="waitlist-email" placeholder="Email Address" required class="w-full bg-brand-light/5 border border-brand-light/10 rounded-lg px-4 py-2 text-brand-light focus:outline-none focus:border-brand-orange transition-colors disabled:opacity-50">
-                            <button type="submit" id="waitlist-submit" class="w-full bg-brand-orange hover:bg-orange-600 disabled:bg-brand-orange/50 text-brand-light font-bold py-2.5 rounded-lg transition-colors flex justify-center items-center gap-2">
+                            <input type="email" id="waitlist-email" placeholder="Email Address" aria-label="Email Address" required class="w-full bg-brand-light/5 border border-brand-light/10 rounded-lg px-4 py-2.5 min-h-[42px] text-brand-light focus:outline-none focus:border-brand-orange transition-colors disabled:opacity-50">
+                            <button type="submit" id="waitlist-submit" class="w-full bg-orange-700 hover:bg-orange-600 disabled:bg-orange-700/50 text-white font-bold py-2.5 min-h-[42px] rounded-lg transition-colors flex justify-center items-center gap-2">
                                 <span id="waitlist-submit-text">Book a Site Survey</span>
-                                <i id="waitlist-submit-spinner" class="fa-solid fa-spinner fa-spin hidden"></i>
+                                <i id="waitlist-submit-spinner" class="fa-solid fa-spinner fa-spin hidden" aria-hidden="true"></i>
                             </button>
                         </form>
                     </div>
@@ -917,13 +950,13 @@
             </div>
             
             <div class="pt-8 border-t border-brand-light/10 flex flex-col md:flex-row justify-between items-center gap-4">
-                <p class="text-brand-light/40 text-sm">
+                <p class="text-brand-light/70 text-sm">
                     &copy; 2026 SunShade Systems, LLC
                 </p>
-                <div class="flex space-x-6 text-brand-light/40">
-                    <a href="https://x.com/tympollack" target="_blank" class="hover:text-brand-light transition-colors"><i class="fa-brands fa-twitter text-xl"></i></a>
-                    <a href="https://linkedin.com/in/tymzpollack" target="_blank" class="hover:text-brand-light transition-colors"><i class="fa-brands fa-linkedin text-xl"></i></a>
-                    <a href="https://github.com/tympollack" target="_blank" class="hover:text-brand-light transition-colors"><i class="fa-brands fa-github text-xl"></i></a>
+                <div class="flex space-x-4 text-brand-light/70">
+                    <a href="https://x.com/tympollack" target="_blank" rel="noopener noreferrer" aria-label="Follow Tym Pollack on X" class="min-w-[36px] min-h-[36px] inline-flex items-center justify-center rounded-lg hover:text-brand-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 transition-colors"><i class="fa-brands fa-twitter text-xl" aria-hidden="true"></i></a>
+                    <a href="https://linkedin.com/in/tymzpollack" target="_blank" rel="noopener noreferrer" aria-label="Connect with Tym Pollack on LinkedIn" class="min-w-[36px] min-h-[36px] inline-flex items-center justify-center rounded-lg hover:text-brand-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 transition-colors"><i class="fa-brands fa-linkedin text-xl" aria-hidden="true"></i></a>
+                    <a href="https://github.com/tympollack" target="_blank" rel="noopener noreferrer" aria-label="View Tym Pollack on GitHub" class="min-w-[36px] min-h-[36px] inline-flex items-center justify-center rounded-lg hover:text-brand-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 transition-colors"><i class="fa-brands fa-github text-xl" aria-hidden="true"></i></a>
                 </div>
             </div>
         </div>
@@ -1099,21 +1132,21 @@
             if (vector === 'civic') {
                 if (vectorInput) vectorInput.value = 'civic';
                 if (submitText) submitText.innerText = 'Join Alpha Testing';
-                if (tabCivic) tabCivic.className = 'flex-1 py-1.5 px-2 rounded-md transition-colors bg-brand-orange text-white text-center';
-                if (tabCommercial) tabCommercial.className = 'flex-1 py-1.5 px-2 rounded-md transition-colors text-brand-light/70 hover:text-white text-center';
-                if (tabNetwork) tabNetwork.className = 'flex-1 py-1.5 px-2 rounded-md transition-colors text-brand-light/70 hover:text-white text-center';
+                if (tabCivic) tabCivic.className = 'flex-1 min-h-[36px] py-2 px-2 rounded-md transition-colors bg-orange-700 text-white text-center';
+                if (tabCommercial) tabCommercial.className = 'flex-1 min-h-[36px] py-2 px-2 rounded-md transition-colors text-brand-light/80 hover:text-white text-center';
+                if (tabNetwork) tabNetwork.className = 'flex-1 min-h-[36px] py-2 px-2 rounded-md transition-colors text-brand-light/80 hover:text-white text-center';
             } else if (vector === 'event_network') {
                 if (vectorInput) vectorInput.value = 'event_network';
                 if (submitText) submitText.innerText = 'Request Deployment Brief';
-                if (tabNetwork) tabNetwork.className = 'flex-1 py-1.5 px-2 rounded-md transition-colors bg-brand-orange text-white text-center';
-                if (tabCommercial) tabCommercial.className = 'flex-1 py-1.5 px-2 rounded-md transition-colors text-brand-light/70 hover:text-white text-center';
-                if (tabCivic) tabCivic.className = 'flex-1 py-1.5 px-2 rounded-md transition-colors text-brand-light/70 hover:text-white text-center';
+                if (tabNetwork) tabNetwork.className = 'flex-1 min-h-[36px] py-2 px-2 rounded-md transition-colors bg-orange-700 text-white text-center';
+                if (tabCommercial) tabCommercial.className = 'flex-1 min-h-[36px] py-2 px-2 rounded-md transition-colors text-brand-light/80 hover:text-white text-center';
+                if (tabCivic) tabCivic.className = 'flex-1 min-h-[36px] py-2 px-2 rounded-md transition-colors text-brand-light/80 hover:text-white text-center';
             } else {
                 if (vectorInput) vectorInput.value = 'commercial';
                 if (submitText) submitText.innerText = 'Book a Site Survey';
-                if (tabCommercial) tabCommercial.className = 'flex-1 py-1.5 px-2 rounded-md transition-colors bg-brand-orange text-white text-center';
-                if (tabNetwork) tabNetwork.className = 'flex-1 py-1.5 px-2 rounded-md transition-colors text-brand-light/70 hover:text-white text-center';
-                if (tabCivic) tabCivic.className = 'flex-1 py-1.5 px-2 rounded-md transition-colors text-brand-light/70 hover:text-white text-center';
+                if (tabCommercial) tabCommercial.className = 'flex-1 min-h-[36px] py-2 px-2 rounded-md transition-colors bg-orange-700 text-white text-center';
+                if (tabNetwork) tabNetwork.className = 'flex-1 min-h-[36px] py-2 px-2 rounded-md transition-colors text-brand-light/80 hover:text-white text-center';
+                if (tabCivic) tabCivic.className = 'flex-1 min-h-[36px] py-2 px-2 rounded-md transition-colors text-brand-light/80 hover:text-white text-center';
             }
             if (emailInput) {
                 emailInput.focus();

@@ -4,7 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "node scripts/build-check.mjs",
+    "start": "node scripts/serve.mjs",
+    "typecheck": "tsc --noEmit",
+    "dod:ui": "sunshade-ui-audit --url http://localhost:3000 --routes / --viewports compact:320x568,mobile:375x667,desktop:1280x800",
+    "dod:ui:overflow": "node scripts/check-control-overflow.mjs",
+    "test": "node scripts/build-check.mjs"
   },
   "repository": {
     "type": "git",
@@ -20,5 +25,9 @@
   "homepage": "https://github.com/tympollack/madeintheshade#readme",
   "dependencies": {
     "resend": "^6.17.2"
+  },
+  "devDependencies": {
+    "@digitalcanopy/ui": "^0.3.0",
+    "typescript": "^7.0.2"
   }
 }
