@@ -27,7 +27,7 @@
     "resend": "^6.51.2"
   },
   "devDependencies": {
-    "@digitalcanopy/ui": "^0.7.0",
+    "@digitalcanopy/ui": "^0.7.1",
     "typescript": "^7.1.2"
   }
 }
